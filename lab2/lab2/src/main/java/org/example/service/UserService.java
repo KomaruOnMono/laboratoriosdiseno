@@ -8,15 +8,6 @@ public class UserService {
     private User cached = null;
     private List<User> users = new ArrayList<>();
 
-    @Override
-    public String toString() {
-        return "\nUser Info:\n" +
-                "ID: " + id + "\n" +
-                "Name: " + name + "\n" +
-                "Role: " + role + "\n" +
-                "Preferences: " + preferencias + "\n";
-    }
-
     public void addUser(User user) {
         users.add(user);
     }
